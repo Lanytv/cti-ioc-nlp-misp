@@ -1,0 +1,5 @@
+Corporate Network & DNS Configuration Guide (Ubuntu 24.04 / Windows Server)
+1. Configure internal gateway at 192.168.1.1 and local management host 10.0.0.15.
+2. Normal DNS traffic should resolve via legitimate public resolvers 8.8.8.8, 8.8.4.4, and 1.1.1.1.
+3. Verify loopback connectivity to 127.0.0.1 and check documentation at ubuntu.com, microsoft.com, and github.com.
+4. Ensure Windows build 10.0.19041.1 has valid system binaries svchost.exe and ntdll.dll unaffected during maintenance.

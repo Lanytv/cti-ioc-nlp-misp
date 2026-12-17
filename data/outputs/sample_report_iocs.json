@@ -1,0 +1,41 @@
+{
+    "report_name": "sample_report.html",
+    "processing_time_sec": 0.0188,
+    "filtered_noise_count": 1,
+    "total_iocs": 3,
+    "iocs": [
+        {
+            "ioc_value": "24d004a104d4d54034dbcffc2a4b19a11f39008a575aa614ea04703480b1022c",
+            "ioc_type": "IOC_HASH_SHA256",
+            "context_triggers": [
+                "download",
+                "dropper",
+                "malware",
+                "sha256"
+            ],
+            "source_sentence": "The malware dropper (SHA256: 24d004a104d4d54034dbcffc2a4b19a11f39008a575aa614ea04703480b1022c) was downloaded from https://cdn-update-service.org/payload.exe."
+        },
+        {
+            "ioc_value": "cdn-update-service.org",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "download",
+                "dropper",
+                "malware",
+                "sha256"
+            ],
+            "source_sentence": "The malware dropper (SHA256: 24d004a104d4d54034dbcffc2a4b19a11f39008a575aa614ea04703480b1022c) was downloaded from https://cdn-update-service.org/payload.exe."
+        },
+        {
+            "ioc_value": "45.155.205.233",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "backdoor",
+                "c2",
+                "command",
+                "control"
+            ],
+            "source_sentence": "Once executed, the backdoor established a Command and Control (C2) channel to 45.155.205.233 over port 443."
+        }
+    ]
+}

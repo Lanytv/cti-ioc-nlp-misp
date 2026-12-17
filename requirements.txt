@@ -1,0 +1,8 @@
+spacy>=3.7.0
+pymupdf>=1.24.0
+beautifulsoup4>=4.12.0
+tldextract>=5.1.0
+psutil>=5.9.0
+requests>=2.31.0
+pymisp>=2.4.180
+urllib3>=2.0.0

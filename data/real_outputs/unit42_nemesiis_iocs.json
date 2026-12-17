@@ -1,0 +1,86 @@
+{
+    "report_name": "unit42_nemesiis.html",
+    "pages": 1,
+    "processing_time_sec": 0.722,
+    "sec_per_page": 0.722,
+    "filtered_noise_count": 37,
+    "total_iocs": 7,
+    "iocs": [
+        {
+            "ioc_value": "asp.net",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "ip",
+                "threat",
+                "url"
+            ],
+            "source_sentence": "Threat Research Center High Profile Threats Vulnerabilities Vulnerabilities NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12) 18 min read Related Products Advanced DNS Security Advanced I"
+        },
+        {
+            "ioc_value": "vb.net",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [],
+            "source_sentence": "This injects VB.NET code that invokes vbc.exe and executes inside the IIS worker process ( w3wp.exe ) with the privileges of the Application Pool account."
+        },
+        {
+            "ioc_value": "wscript.shell",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [],
+            "source_sentence": "\"winsxs[a-z0-9_]*..cctor\", 1, 0), hit_stale_query_uri = if(RequestURI ~= \"^https?://[^/]+/\\?.{1,2}\\?\", 1, 0), hit_shell_com = if(lowercase(ComObject) in (\"wscript.shell\", \"shell.application\", \"scripting.filesystemobject\", \"msxml2.xmlhttp\", \"adodb.str"
+        },
+        {
+            "ioc_value": "adodb.stream",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [],
+            "source_sentence": "\"winsxs[a-z0-9_]*..cctor\", 1, 0), hit_stale_query_uri = if(RequestURI ~= \"^https?://[^/]+/\\?.{1,2}\\?\", 1, 0), hit_shell_com = if(lowercase(ComObject) in (\"wscript.shell\", \"shell.application\", \"scripting.filesystemobject\", \"msxml2.xmlhttp\", \"adodb.str"
+        },
+        {
+            "ioc_value": "168.144.137.247",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "exploit",
+                "host",
+                "indicator",
+                "loader",
+                "payload",
+                "sha256",
+                "url"
+            ],
+            "source_sentence": "Indicators of Compromise Type Indicator Description IPv4 168.144.137.247 Exploit source IPv4 198.211.104.54 Payload host and encryptor communication; also an exploit source URL http://198.211.104.54/data.js Referenced in exploit requests HTTP header "
+        },
+        {
+            "ioc_value": "198.211.104.54",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "exploit",
+                "host",
+                "indicator",
+                "loader",
+                "payload",
+                "sha256",
+                "url"
+            ],
+            "source_sentence": "Indicators of Compromise Type Indicator Description IPv4 168.144.137.247 Exploit source IPv4 198.211.104.54 Payload host and encryptor communication; also an exploit source URL http://198.211.104.54/data.js Referenced in exploit requests HTTP header "
+        },
+        {
+            "ioc_value": "c172cb49d6d903249d222772f912abe5b8f0334d402eb0a7f8011ad4c949a7fe",
+            "ioc_type": "IOC_HASH_SHA256",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "exploit",
+                "host",
+                "indicator",
+                "loader",
+                "payload",
+                "sha256",
+                "url"
+            ],
+            "source_sentence": "Indicators of Compromise Type Indicator Description IPv4 168.144.137.247 Exploit source IPv4 198.211.104.54 Payload host and encryptor communication; also an exploit source URL http://198.211.104.54/data.js Referenced in exploit requests HTTP header "
+        }
+    ]
+}

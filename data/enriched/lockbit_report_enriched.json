@@ -1,0 +1,158 @@
+{
+    "report_name": "lockbit_report.pdf",
+    "pages": 1,
+    "processing_time_sec": 0.0355,
+    "sec_per_page": 0.0355,
+    "filtered_noise_count": 6,
+    "total_iocs": 5,
+    "iocs": [
+        {
+            "ioc_value": "malicious-dropper.net",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "download",
+                "dropper",
+                "ioc"
+            ],
+            "source_sentence": "2. Technical Analysis & IOCs The initial dropper payload.exe was downloaded from http://malicious-dropper.net/stage2.bin.",
+            "enrichment": {
+                "virustotal": {
+                    "source": "VirusTotal API v3",
+                    "found": true,
+                    "malicious": 0,
+                    "suspicious": 0,
+                    "harmless": 54,
+                    "detection_ratio": "0/92",
+                    "country": "N/A",
+                    "as_owner": "N/A",
+                    "popular_threat_label": "N/A"
+                },
+                "verdict": "UNKNOWN_OR_CLEAN",
+                "confirmed_malicious": false
+            },
+            "confirmed_malicious": false
+        },
+        {
+            "ioc_value": "185.220.101.45",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "c2",
+                "exfiltrate",
+                "malware"
+            ],
+            "source_sentence": "The malware established a C2 channel to 185.220.101.45 and exfiltrated data to 91.214.124.88.",
+            "enrichment": {
+                "virustotal": {
+                    "source": "VirusTotal API v3",
+                    "found": true,
+                    "malicious": 13,
+                    "suspicious": 3,
+                    "harmless": 46,
+                    "detection_ratio": "13/92",
+                    "country": "DE",
+                    "as_owner": "Stiftung Erneuerbare Freiheit",
+                    "popular_threat_label": "N/A"
+                },
+                "abuseipdb": {
+                    "source": "AbuseIPDB API v2",
+                    "abuse_confidence_score": 100,
+                    "country_code": "DE",
+                    "isp": "Network for Tor-Exit traffic.",
+                    "total_reports": 285
+                },
+                "verdict": "MALICIOUS",
+                "confirmed_malicious": true
+            },
+            "confirmed_malicious": true
+        },
+        {
+            "ioc_value": "91.214.124.88",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "c2",
+                "exfiltrate",
+                "malware"
+            ],
+            "source_sentence": "The malware established a C2 channel to 185.220.101.45 and exfiltrated data to 91.214.124.88.",
+            "enrichment": {
+                "virustotal": {
+                    "source": "VirusTotal API v3",
+                    "found": true,
+                    "malicious": 0,
+                    "suspicious": 0,
+                    "harmless": 0,
+                    "detection_ratio": "0/92",
+                    "country": "UA",
+                    "as_owner": "Orizon Telecom S.A",
+                    "popular_threat_label": "N/A"
+                },
+                "abuseipdb": {
+                    "source": "AbuseIPDB API v2",
+                    "abuse_confidence_score": 0,
+                    "country_code": "GR",
+                    "isp": "ORIZON TELECOM S.A",
+                    "total_reports": 0
+                },
+                "verdict": "UNKNOWN_OR_CLEAN",
+                "confirmed_malicious": false
+            },
+            "confirmed_malicious": false
+        },
+        {
+            "ioc_value": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "ioc_type": "IOC_HASH_SHA256",
+            "context_triggers": [
+                "binary",
+                "hash",
+                "indicator",
+                "md5",
+                "ransomware"
+            ],
+            "source_sentence": "The observed SHA-256 hash of the ransomware binary is: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 An additional MD5 indicator was recorded as 44d88612fea8a8f36de82e1278abb02f.",
+            "enrichment": {
+                "virustotal": {
+                    "source": "VirusTotal API v3",
+                    "found": true,
+                    "malicious": 0,
+                    "suspicious": 0,
+                    "harmless": 0,
+                    "detection_ratio": "0/73",
+                    "country": "N/A",
+                    "as_owner": "N/A",
+                    "popular_threat_label": "N/A"
+                },
+                "verdict": "UNKNOWN_OR_CLEAN",
+                "confirmed_malicious": false
+            },
+            "confirmed_malicious": false
+        },
+        {
+            "ioc_value": "44d88612fea8a8f36de82e1278abb02f",
+            "ioc_type": "IOC_HASH_MD5",
+            "context_triggers": [
+                "binary",
+                "hash",
+                "indicator",
+                "md5",
+                "ransomware"
+            ],
+            "source_sentence": "The observed SHA-256 hash of the ransomware binary is: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 An additional MD5 indicator was recorded as 44d88612fea8a8f36de82e1278abb02f.",
+            "enrichment": {
+                "virustotal": {
+                    "source": "VirusTotal API v3",
+                    "found": true,
+                    "malicious": 64,
+                    "suspicious": 0,
+                    "harmless": 0,
+                    "detection_ratio": "64/73",
+                    "country": "N/A",
+                    "as_owner": "N/A",
+                    "popular_threat_label": "virus.eicar/test"
+                },
+                "verdict": "MALICIOUS",
+                "confirmed_malicious": true
+            },
+            "confirmed_malicious": true
+        }
+    ]
+}

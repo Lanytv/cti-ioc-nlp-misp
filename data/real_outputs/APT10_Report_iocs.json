@@ -1,0 +1,107 @@
+{
+    "report_name": "APT10_Report.pdf",
+    "pages": 36,
+    "processing_time_sec": 0.3039,
+    "sec_per_page": 0.0084,
+    "filtered_noise_count": 67,
+    "total_iocs": 10,
+    "iocs": [
+        {
+            "ioc_value": "www.volexity.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [],
+            "source_sentence": "3 https://www.volexity.com/blog/2019/09/02/digital-crackdown-large-scale-surveillance-and-exploitation- of-uyghurs/ 4 www.adeo.com.tr Scenario of the Attack APT10 follows a pretty straight forward scenario."
+        },
+        {
+            "ioc_value": "www.secureworks.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "sample",
+                "threat"
+            ],
+            "source_sentence": "9 https://github.com/HiwinCN/HTran 10 https://www.secureworks.com/research/htran 10 www.adeo.com.tr Figure 10 – Flow of the injection procedure Figure 11 – Decryption Routine Sample #1 Figure 12 – Decryption Routine Sample #2 11 www.adeo.com.tr Cobal"
+        },
+        {
+            "ioc_value": "www.praetorian.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [],
+            "source_sentence": "Figure 16 – Chrome credential dumping tool execution 12 https://www.praetorian.com/blog/mitigating-mimikatz-wdigest-cleartext-credential-theft 13 www.adeo.com.tr Figure 17 – Source code for “chrome_dump.py” Figure 18 – File modifications activities o"
+        },
+        {
+            "ioc_value": "ired.team",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "domain",
+                "hash",
+                "ip"
+            ],
+            "source_sentence": "13 https://ired.team/offensive-security-experiments/active-directory-kerberos-abuse/dump-password- hashes-from-domain-controller-with-dcsync Computer IP Username 14 www.adeo.com.tr Lateral Movements"
+        },
+        {
+            "ioc_value": "52.220.31.209",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "hash",
+                "md5",
+                "sha1",
+                "sha256"
+            ],
+            "source_sentence": "C:\\Windows\\Temp\\log\\portscan1.ps1 C:\\Windows\\temp\\log\\dcsy.ps1 C:\\Windows\\Temp\\log\\rubeus_40.exe C:\\Windows\\Tasks\\svchost.exe C:\\Windows\\system32\\drivers\\etc\\svchost.exe C:\\ProgramData\\microsoft\\drm\\conhost.exe C:\\ProgramData\\microsoft\\mf\\conhost.exe"
+        },
+        {
+            "ioc_value": "rare-coisns.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "hash",
+                "md5",
+                "sha1",
+                "sha256"
+            ],
+            "source_sentence": "C:\\Windows\\Temp\\log\\portscan1.ps1 C:\\Windows\\temp\\log\\dcsy.ps1 C:\\Windows\\Temp\\log\\rubeus_40.exe C:\\Windows\\Tasks\\svchost.exe C:\\Windows\\system32\\drivers\\etc\\svchost.exe C:\\ProgramData\\microsoft\\drm\\conhost.exe C:\\ProgramData\\microsoft\\mf\\conhost.exe"
+        },
+        {
+            "ioc_value": "149.28.130.250",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "hash",
+                "md5",
+                "sha1",
+                "sha256"
+            ],
+            "source_sentence": "C:\\Windows\\Temp\\log\\portscan1.ps1 C:\\Windows\\temp\\log\\dcsy.ps1 C:\\Windows\\Temp\\log\\rubeus_40.exe C:\\Windows\\Tasks\\svchost.exe C:\\Windows\\system32\\drivers\\etc\\svchost.exe C:\\ProgramData\\microsoft\\drm\\conhost.exe C:\\ProgramData\\microsoft\\mf\\conhost.exe"
+        },
+        {
+            "ioc_value": "45.77.249.192",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "hash",
+                "md5",
+                "sha1",
+                "sha256"
+            ],
+            "source_sentence": "C:\\Windows\\Temp\\log\\portscan1.ps1 C:\\Windows\\temp\\log\\dcsy.ps1 C:\\Windows\\Temp\\log\\rubeus_40.exe C:\\Windows\\Tasks\\svchost.exe C:\\Windows\\system32\\drivers\\etc\\svchost.exe C:\\ProgramData\\microsoft\\drm\\conhost.exe C:\\ProgramData\\microsoft\\mf\\conhost.exe"
+        },
+        {
+            "ioc_value": "api.jquery-map.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "hash",
+                "md5",
+                "sha1",
+                "sha256"
+            ],
+            "source_sentence": "C:\\Windows\\Temp\\log\\portscan1.ps1 C:\\Windows\\temp\\log\\dcsy.ps1 C:\\Windows\\Temp\\log\\rubeus_40.exe C:\\Windows\\Tasks\\svchost.exe C:\\Windows\\system32\\drivers\\etc\\svchost.exe C:\\ProgramData\\microsoft\\drm\\conhost.exe C:\\ProgramData\\microsoft\\mf\\conhost.exe"
+        },
+        {
+            "ioc_value": "66.42.61.253",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "hash",
+                "md5",
+                "sha1",
+                "sha256"
+            ],
+            "source_sentence": "C:\\Windows\\Temp\\log\\portscan1.ps1 C:\\Windows\\temp\\log\\dcsy.ps1 C:\\Windows\\Temp\\log\\rubeus_40.exe C:\\Windows\\Tasks\\svchost.exe C:\\Windows\\system32\\drivers\\etc\\svchost.exe C:\\ProgramData\\microsoft\\drm\\conhost.exe C:\\ProgramData\\microsoft\\mf\\conhost.exe"
+        }
+    ]
+}

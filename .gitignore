@@ -1,0 +1,10 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/ioc_cache.json
+phu_luc_D_ma_nguon.txt
+.DS_Store
+reference/tram/
+reference/

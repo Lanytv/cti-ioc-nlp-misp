@@ -1,0 +1,15 @@
+{
+    "sample_report.html": {
+        "IOC_IP": ["45.155.205.233"],
+        "IOC_DOMAIN": ["cdn-update-service.org"],
+        "IOC_HASH": ["24d004a104d4d54034dbcffc2a4b19a11f39008a575aa614ea04703480b1022c"]
+    },
+    "lockbit_report.pdf": {
+        "IOC_IP": ["185.220.101.45", "91.214.124.88"],
+        "IOC_DOMAIN": ["malicious-dropper.net"],
+        "IOC_HASH": [
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "44d88612fea8a8f36de82e1278abb02f"
+        ]
+    }
+}

@@ -1,0 +1,1060 @@
+{
+    "report_name": "kaspersky_redoctober.pdf",
+    "pages": 21,
+    "processing_time_sec": 0.5754,
+    "sec_per_page": 0.0274,
+    "filtered_noise_count": 138,
+    "total_iocs": 102,
+    "iocs": [
+        {
+            "ioc_value": "scpkrp.gmx",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "backdoor",
+                "compromise",
+                "loader"
+            ],
+            "source_sentence": "Main backdoor encrypted body, known filenames (same location on disk as “the loader”): fsmgmtio32.msc cfsyn.pcs frpdhry.hry ime64ex.ncs io32.ocx lhafd.gcp Whitepaper: Operation “Red October” - Indicators of Compromise and Mitigation Data lsc32i.cmp o"
+        },
+        {
+            "ioc_value": "bb-apps-world.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "blackberry-apps-world.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "blackberry-update.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "csrss-check-new.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "csrss-update-new.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "csrss-upgrade-new.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "dailyinfonews.net",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "dll-host.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "dll-host-check.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "dll-host-udate.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "dll-host-update.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "dllupdate.info",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "drivers-check.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "drivers-get.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "drivers-update-online.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "genuine-check.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "genuineservicecheck.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "genuineupdate.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "hotinfonews.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "microsoftcheck.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "microsoft-msdn.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "microsoftosupdate.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "mobile-update.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "msgenuine.net",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "msinfoonline.org",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "msonlinecheck.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "msonlineget.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "msonlineupdate.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "ms-software-check.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "ms-software-genuine.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "ms-software-update.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "new-driver-upgrade.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "nt-windows-check.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "nt-windows-online.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "nt-windows-update.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "osgenuine.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "os-microsoft-check.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "os-microsoft-update.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "security-mobile.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "shellupdate.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "svchost-check.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "svchost-online.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "svchost-update.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "update-genuine.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "win-check-update.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "windowscheckupdate.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "windows-genuine.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "windowsonlineupdate.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "win-driver-upgrade.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "wingenuine.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "wins-driver-check.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "wins-driver-update.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "wins-update.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "winupdateonline.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "winupdateos.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "world-mobile-congress.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "xponlineupdate.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "command",
+                "compromise",
+                "control",
+                "domain"
+            ],
+            "source_sentence": "The following Command and Control domains have been observed in the attacks: bb-apps-world.com blackberry-apps-world.com blackberry-update.com csrss-check-new.com csrss-update-new.com csrss-upgrade-new.com dailyinfonews.net dll-host.com dll-host-chec"
+        },
+        {
+            "ioc_value": "141.101.239.225",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "178.162.129.237",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "178.162.182.42",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "178.63.208.49",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "188.40.19.247",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "31.184.234.18",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "31.41.45.9",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "37.235.54.48",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "46.4.202.86",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "77.72.133.161",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "78.46.173.15",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "88.198.30.44",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "88.198.85.161",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "88.198.85.162",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "92.53.105.40",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "95.168.172.69",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "31.41.45.139",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "91.226.31.40",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "178.63.208.63",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "31.41.45.119",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "176.9.241.254",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "31.41.45.179",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "176.9.189.36",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "92.53.105.214",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "188.40.19.244",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "85.25.104.57",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "attacker",
+                "compromise",
+                "ip"
+            ],
+            "source_sentence": "Here’s a list of known IPs associated with the attackers: 141.101.239.225 178.162.129.237 178.162.182.42 178.63.208.49 188.40.19.247 31.184.234.18 31.41.45.9 37.235.54.48 46.4.202.86 77.72.133.161 Whitepaper: Operation “Red October” - Indicators of C"
+        },
+        {
+            "ioc_value": "world.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "compromise",
+                "domain"
+            ],
+            "source_sentence": "Whitepaper: Operation “Red October” - Indicators of Compromise and Mitigation Data alert udp $HOME_NET any -> any 53 (msg:\"DNS query for Red October domain bb-apps- world.com\"; content:\"|01 00 00 01 00 00 00 00 00"
+        },
+        {
+            "ioc_value": "apps-world.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "domain",
+                "url"
+            ],
+            "source_sentence": "00|\"; depth:10; offset:2; content:\"|04|bb-apps- world|04|com\"; fast_pattern; reference:url,www.securelist.com/en/blog/785/The_Red_October_Campaign_An_Advanced_Cy ber_Espionage_Network_Targeting_Diplomatic_and_Government_Agencies; classtype:bad- unkno"
+        },
+        {
+            "ioc_value": "update.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "domain",
+                "url"
+            ],
+            "source_sentence": "00|\"; depth:10; offset:2; content:\"|04|blackberry-apps-world|04|com\"; fast_pattern; reference:url,www.securelist.com/en/blog/785/The_Red_October_Campaign_An_Advanced_Cy ber_Espionage_Network_Targeting_Diplomatic_and_Government_Agencies; classtype:bad"
+        },
+        {
+            "ioc_value": "new.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "domain",
+                "url"
+            ],
+            "source_sentence": "00|\"; depth:10; offset:2; content:\"|04|blackberry-update|04|com\"; fast_pattern; reference:url,www.securelist.com/en/blog/785/The_Red_October_Campaign_An_Advanced_Cy ber_Espionage_Network_Targeting_Diplomatic_and_Government_Agencies; classtype:bad- un"
+        },
+        {
+            "ioc_value": "upgrade-new.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "domain",
+                "url"
+            ],
+            "source_sentence": "00|\"; depth:10; offset:2; content:\"|04|csrss- update-new|04|com\"; fast_pattern; reference:url,www.securelist.com/en/blog/785/The_Red_October_Campaign_An_Advanced_Cy ber_Espionage_Network_Targeting_Diplomatic_and_Government_Agencies; classtype:bad- un"
+        },
+        {
+            "ioc_value": "check.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "domain",
+                "url"
+            ],
+            "source_sentence": "00|\"; depth:10; offset:2; content:\"|04|dll-host|04|com\"; fast_pattern; reference:url,www.securelist.com/en/blog/785/The_Red_October_Campaign_An_Advanced_Cy ber_Espionage_Network_Targeting_Diplomatic_and_Government_Agencies; classtype:bad- unknown; si"
+        },
+        {
+            "ioc_value": "udate.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "domain",
+                "url"
+            ],
+            "source_sentence": "00|\"; depth:10; offset:2; content:\"|04|dll-host- check|04|com\"; fast_pattern; reference:url,www.securelist.com/en/blog/785/The_Red_October_Campaign_An_Advanced_Cy ber_Espionage_Network_Targeting_Diplomatic_and_Government_Agencies; classtype:bad- unkn"
+        },
+        {
+            "ioc_value": "get.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "domain",
+                "url"
+            ],
+            "source_sentence": "00|\"; depth:10; offset:2; content:\"|04|drivers- check|04|com \"; fast_pattern; reference:url,www.securelist.com/en/blog/785/The_Red_October_Campaign_An_Advanced_Cy ber_Espionage_Network_Targeting_Diplomatic_and_Government_Agencies; classtype:bad- unkn"
+        },
+        {
+            "ioc_value": "update-online.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "domain",
+                "url"
+            ],
+            "source_sentence": "00|\"; depth:10; offset:2; content:\"|04|drivers- get|04|com\"; fast_pattern; reference:url,www.securelist.com/en/blog/785/The_Red_October_Campaign_An_Advanced_Cy ber_Espionage_Network_Targeting_Diplomatic_and_Government_Agencies; classtype:bad- unknown"
+        },
+        {
+            "ioc_value": "msdn.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "domain",
+                "url"
+            ],
+            "source_sentence": "00|\"; depth:10; offset:2; content:\"|04|microsoftcheck|04|com\"; fast_pattern; reference:url,www.securelist.com/en/blog/785/The_Red_October_Campaign_An_Advanced_Cy ber_Espionage_Network_Targeting_Diplomatic_and_Government_Agencies; classtype:bad- unkno"
+        },
+        {
+            "ioc_value": "genuine.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "compromise",
+                "domain"
+            ],
+            "source_sentence": "sid:111111141; rev:1;) Whitepaper: Operation “Red October” - Indicators of Compromise and Mitigation Data alert udp $HOME_NET any -> any 53 (msg:\"DNS query for Red October domain ms-software- genuine.com\"; content:\"|01 00 00 01 00 00 00 00 00"
+        },
+        {
+            "ioc_value": "upgrade.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "domain",
+                "url"
+            ],
+            "source_sentence": "00|\"; depth:10; offset:2; content:\"|04|ms- software-update|04|com\"; fast_pattern; reference:url,www.securelist.com/en/blog/785/The_Red_October_Campaign_An_Advanced_Cy ber_Espionage_Network_Targeting_Diplomatic_and_Government_Agencies; classtype:bad- "
+        },
+        {
+            "ioc_value": "online.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "domain",
+                "url"
+            ],
+            "source_sentence": "00|\"; depth:10; offset:2; content:\"|04|nt- windows-check|04|com\"; fast_pattern; reference:url,www.securelist.com/en/blog/785/The_Red_October_Campaign_An_Advanced_Cy ber_Espionage_Network_Targeting_Diplomatic_and_Government_Agencies; classtype:bad- un"
+        },
+        {
+            "ioc_value": "mobile.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "domain",
+                "url"
+            ],
+            "source_sentence": "00|\"; depth:10; offset:2; content:\"|04|os- microsoft-update|04|com\"; fast_pattern; reference:url,www.securelist.com/en/blog/785/The_Red_October_Campaign_An_Advanced_Cy ber_Espionage_Network_Targeting_Diplomatic_and_Government_Agencies; classtype:bad-"
+        },
+        {
+            "ioc_value": "congress.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "domain",
+                "url"
+            ],
+            "source_sentence": "00|\"; depth:10; offset:2; content:\"|04|winupdateos|04|com\"; fast_pattern; reference:url,www.securelist.com/en/blog/785/The_Red_October_Campaign_An_Advanced_Cy ber_Espionage_Network_Targeting_Diplomatic_and_Government_Agencies; classtype:bad- unknown;"
+        },
+        {
+            "ioc_value": "www.openioc.org",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [],
+            "source_sentence": "The OpenIOC WebSite: http://www.openioc.org/ 3. ‘snort’ website: http://www.snort.org/ 4. Emerging Threats website: https://www.emergingthreats.net/ 5."
+        },
+        {
+            "ioc_value": "www.snort.org",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [],
+            "source_sentence": "The OpenIOC WebSite: http://www.openioc.org/ 3. ‘snort’ website: http://www.snort.org/ 4. Emerging Threats website: https://www.emergingthreats.net/ 5."
+        },
+        {
+            "ioc_value": "www.emergingthreats.net",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [],
+            "source_sentence": "The OpenIOC WebSite: http://www.openioc.org/ 3. ‘snort’ website: http://www.snort.org/ 4. Emerging Threats website: https://www.emergingthreats.net/ 5."
+        }
+    ]
+}

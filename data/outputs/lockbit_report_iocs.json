@@ -1,0 +1,50 @@
+{
+    "report_name": "lockbit_report.pdf",
+    "processing_time_sec": 0.0287,
+    "filtered_noise_count": 6,
+    "total_iocs": 4,
+    "iocs": [
+        {
+            "ioc_value": "185.220.101.45",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "c2",
+                "exfiltrate",
+                "malware"
+            ],
+            "source_sentence": "The malware established a C2 channel to 185.220.101.45 and exfiltrated data to 91.214.124.88."
+        },
+        {
+            "ioc_value": "91.214.124.88",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "c2",
+                "exfiltrate",
+                "malware"
+            ],
+            "source_sentence": "The malware established a C2 channel to 185.220.101.45 and exfiltrated data to 91.214.124.88."
+        },
+        {
+            "ioc_value": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "ioc_type": "IOC_HASH_SHA256",
+            "context_triggers": [
+                "hash",
+                "indicator",
+                "md5",
+                "ransomware"
+            ],
+            "source_sentence": "The observed SHA-256 hash of the ransomware binary is: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 An additional MD5 indicator was recorded as 44d88612fea8a8f36de82e1278abb02f."
+        },
+        {
+            "ioc_value": "44d88612fea8a8f36de82e1278abb02f",
+            "ioc_type": "IOC_HASH_MD5",
+            "context_triggers": [
+                "hash",
+                "indicator",
+                "md5",
+                "ransomware"
+            ],
+            "source_sentence": "The observed SHA-256 hash of the ransomware binary is: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 An additional MD5 indicator was recorded as 44d88612fea8a8f36de82e1278abb02f."
+        }
+    ]
+}

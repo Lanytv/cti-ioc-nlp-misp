@@ -1,0 +1,211 @@
+{
+    "report_name": "ADEO-Lazarus-APT38-Threat-Analysis-Report.pdf",
+    "pages": 28,
+    "processing_time_sec": 0.3176,
+    "sec_per_page": 0.0113,
+    "filtered_noise_count": 50,
+    "total_iocs": 25,
+    "iocs": [
+        {
+            "ioc_value": "www.scmagazineuk.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [],
+            "source_sentence": "The group is also known to have a part in Automated Teller Machine (ATM) schemes – referred by the U.S Government as “FastCache”.5 3 https://www.scmagazineuk.com/north-korea-apt-wannacry-linked-multiple-independent- researchers/article/1474646 4 http"
+        },
+        {
+            "ioc_value": "www.us-cert.gov",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [],
+            "source_sentence": "The group is also known to have a part in Automated Teller Machine (ATM) schemes – referred by the U.S Government as “FastCache”.5 3 https://www.scmagazineuk.com/north-korea-apt-wannacry-linked-multiple-independent- researchers/article/1474646 4 http"
+        },
+        {
+            "ioc_value": "www.cobaltstrike.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "compromise",
+                "threat"
+            ],
+            "source_sentence": "6 https://github.com/BC-SECURITY/Empire 7 https://www.cobaltstrike.com/ 8 https://github.com/PowerShellMafia/PowerSploit 9 https://github.com/GhostPack/SafetyKatz 6 www.adeo.com.tr Initial Access and Compromise After investigating the attack, we dete"
+        },
+        {
+            "ioc_value": "powersploit.readthedocs.io",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "attacker",
+                "command",
+                "compromise",
+                "hash",
+                "payload"
+            ],
+            "source_sentence": "Windows powershell logs also contained the traces of the group requesting tickets for service accounts by leveraging kerberoasting technique.16 Encoded powershell command Generate hashes from SPNs for offline cracking 15 https://github.com/GhostPack/"
+        },
+        {
+            "ioc_value": "books.google.com.tr",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "binary",
+                "rat"
+            ],
+            "source_sentence": "Although the actual assembly was virtualized, the group had not used the packer the way it was intended which left a lot of routines unpacked Vm_main 18 https://books.google.com.tr/books?id=U1jOAwAAQBAJ&pg=PA356&lpg=PA356&dq=ServiceDll.dll&source =bl"
+        },
+        {
+            "ioc_value": "www.oreans.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "binary",
+                "rat"
+            ],
+            "source_sentence": "Although the actual assembly was virtualized, the group had not used the packer the way it was intended which left a lot of routines unpacked Vm_main 18 https://books.google.com.tr/books?id=U1jOAwAAQBAJ&pg=PA356&lpg=PA356&dq=ServiceDll.dll&source =bl"
+        },
+        {
+            "ioc_value": "109.73.73.228",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "compromise"
+            ],
+            "source_sentence": "YqvFN1itThAkmBFljWoJ7X0Lnj7Kf+YYi0D1r36YMtwRpxECLZ/q8tpq33:I6ao52pn Rr3FywRpxEKZ5q33 49152:6BPcRqYPLjknhrnCKuPvsFvhpBbs5mJTKbL+wZhCFBqDYIfhFtmNne:d8kEdCBaxb Tw/X 768:aQ1PWoWzXyjJsTKJUniYs1pdLn4nDT622YuYDIhscWTJqLPNofEDy9nAXmIEHbKa:aQ 5WDziX+nD0LWT6FY"
+        },
+        {
+            "ioc_value": "185.99.133.60",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "compromise"
+            ],
+            "source_sentence": "YqvFN1itThAkmBFljWoJ7X0Lnj7Kf+YYi0D1r36YMtwRpxECLZ/q8tpq33:I6ao52pn Rr3FywRpxEKZ5q33 49152:6BPcRqYPLjknhrnCKuPvsFvhpBbs5mJTKbL+wZhCFBqDYIfhFtmNne:d8kEdCBaxb Tw/X 768:aQ1PWoWzXyjJsTKJUniYs1pdLn4nDT622YuYDIhscWTJqLPNofEDy9nAXmIEHbKa:aQ 5WDziX+nD0LWT6FY"
+        },
+        {
+            "ioc_value": "5.152.222.114",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "compromise"
+            ],
+            "source_sentence": "YqvFN1itThAkmBFljWoJ7X0Lnj7Kf+YYi0D1r36YMtwRpxECLZ/q8tpq33:I6ao52pn Rr3FywRpxEKZ5q33 49152:6BPcRqYPLjknhrnCKuPvsFvhpBbs5mJTKbL+wZhCFBqDYIfhFtmNne:d8kEdCBaxb Tw/X 768:aQ1PWoWzXyjJsTKJUniYs1pdLn4nDT622YuYDIhscWTJqLPNofEDy9nAXmIEHbKa:aQ 5WDziX+nD0LWT6FY"
+        },
+        {
+            "ioc_value": "185.141.26.46",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "compromise"
+            ],
+            "source_sentence": "YqvFN1itThAkmBFljWoJ7X0Lnj7Kf+YYi0D1r36YMtwRpxECLZ/q8tpq33:I6ao52pn Rr3FywRpxEKZ5q33 49152:6BPcRqYPLjknhrnCKuPvsFvhpBbs5mJTKbL+wZhCFBqDYIfhFtmNne:d8kEdCBaxb Tw/X 768:aQ1PWoWzXyjJsTKJUniYs1pdLn4nDT622YuYDIhscWTJqLPNofEDy9nAXmIEHbKa:aQ 5WDziX+nD0LWT6FY"
+        },
+        {
+            "ioc_value": "185.117.75.81",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "compromise"
+            ],
+            "source_sentence": "YqvFN1itThAkmBFljWoJ7X0Lnj7Kf+YYi0D1r36YMtwRpxECLZ/q8tpq33:I6ao52pn Rr3FywRpxEKZ5q33 49152:6BPcRqYPLjknhrnCKuPvsFvhpBbs5mJTKbL+wZhCFBqDYIfhFtmNne:d8kEdCBaxb Tw/X 768:aQ1PWoWzXyjJsTKJUniYs1pdLn4nDT622YuYDIhscWTJqLPNofEDy9nAXmIEHbKa:aQ 5WDziX+nD0LWT6FY"
+        },
+        {
+            "ioc_value": "179.43.140.76",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "compromise"
+            ],
+            "source_sentence": "YqvFN1itThAkmBFljWoJ7X0Lnj7Kf+YYi0D1r36YMtwRpxECLZ/q8tpq33:I6ao52pn Rr3FywRpxEKZ5q33 49152:6BPcRqYPLjknhrnCKuPvsFvhpBbs5mJTKbL+wZhCFBqDYIfhFtmNne:d8kEdCBaxb Tw/X 768:aQ1PWoWzXyjJsTKJUniYs1pdLn4nDT622YuYDIhscWTJqLPNofEDy9nAXmIEHbKa:aQ 5WDziX+nD0LWT6FY"
+        },
+        {
+            "ioc_value": "141.255.166.145",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "compromise"
+            ],
+            "source_sentence": "YqvFN1itThAkmBFljWoJ7X0Lnj7Kf+YYi0D1r36YMtwRpxECLZ/q8tpq33:I6ao52pn Rr3FywRpxEKZ5q33 49152:6BPcRqYPLjknhrnCKuPvsFvhpBbs5mJTKbL+wZhCFBqDYIfhFtmNne:d8kEdCBaxb Tw/X 768:aQ1PWoWzXyjJsTKJUniYs1pdLn4nDT622YuYDIhscWTJqLPNofEDy9nAXmIEHbKa:aQ 5WDziX+nD0LWT6FY"
+        },
+        {
+            "ioc_value": "66.70.218.49",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "compromise"
+            ],
+            "source_sentence": "YqvFN1itThAkmBFljWoJ7X0Lnj7Kf+YYi0D1r36YMtwRpxECLZ/q8tpq33:I6ao52pn Rr3FywRpxEKZ5q33 49152:6BPcRqYPLjknhrnCKuPvsFvhpBbs5mJTKbL+wZhCFBqDYIfhFtmNne:d8kEdCBaxb Tw/X 768:aQ1PWoWzXyjJsTKJUniYs1pdLn4nDT622YuYDIhscWTJqLPNofEDy9nAXmIEHbKa:aQ 5WDziX+nD0LWT6FY"
+        },
+        {
+            "ioc_value": "31.220.1.151",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "compromise"
+            ],
+            "source_sentence": "YqvFN1itThAkmBFljWoJ7X0Lnj7Kf+YYi0D1r36YMtwRpxECLZ/q8tpq33:I6ao52pn Rr3FywRpxEKZ5q33 49152:6BPcRqYPLjknhrnCKuPvsFvhpBbs5mJTKbL+wZhCFBqDYIfhFtmNne:d8kEdCBaxb Tw/X 768:aQ1PWoWzXyjJsTKJUniYs1pdLn4nDT622YuYDIhscWTJqLPNofEDy9nAXmIEHbKa:aQ 5WDziX+nD0LWT6FY"
+        },
+        {
+            "ioc_value": "177.67.80.189",
+            "ioc_type": "IOC_IP",
+            "context_triggers": [
+                "compromise"
+            ],
+            "source_sentence": "YqvFN1itThAkmBFljWoJ7X0Lnj7Kf+YYi0D1r36YMtwRpxECLZ/q8tpq33:I6ao52pn Rr3FywRpxEKZ5q33 49152:6BPcRqYPLjknhrnCKuPvsFvhpBbs5mJTKbL+wZhCFBqDYIfhFtmNne:d8kEdCBaxb Tw/X 768:aQ1PWoWzXyjJsTKJUniYs1pdLn4nDT622YuYDIhscWTJqLPNofEDy9nAXmIEHbKa:aQ 5WDziX+nD0LWT6FY"
+        },
+        {
+            "ioc_value": "netcant.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "compromise"
+            ],
+            "source_sentence": "YqvFN1itThAkmBFljWoJ7X0Lnj7Kf+YYi0D1r36YMtwRpxECLZ/q8tpq33:I6ao52pn Rr3FywRpxEKZ5q33 49152:6BPcRqYPLjknhrnCKuPvsFvhpBbs5mJTKbL+wZhCFBqDYIfhFtmNne:d8kEdCBaxb Tw/X 768:aQ1PWoWzXyjJsTKJUniYs1pdLn4nDT622YuYDIhscWTJqLPNofEDy9nAXmIEHbKa:aQ 5WDziX+nD0LWT6FY"
+        },
+        {
+            "ioc_value": "vlad-cdn.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "compromise"
+            ],
+            "source_sentence": "YqvFN1itThAkmBFljWoJ7X0Lnj7Kf+YYi0D1r36YMtwRpxECLZ/q8tpq33:I6ao52pn Rr3FywRpxEKZ5q33 49152:6BPcRqYPLjknhrnCKuPvsFvhpBbs5mJTKbL+wZhCFBqDYIfhFtmNne:d8kEdCBaxb Tw/X 768:aQ1PWoWzXyjJsTKJUniYs1pdLn4nDT622YuYDIhscWTJqLPNofEDy9nAXmIEHbKa:aQ 5WDziX+nD0LWT6FY"
+        },
+        {
+            "ioc_value": "ipaycol.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "compromise"
+            ],
+            "source_sentence": "YqvFN1itThAkmBFljWoJ7X0Lnj7Kf+YYi0D1r36YMtwRpxECLZ/q8tpq33:I6ao52pn Rr3FywRpxEKZ5q33 49152:6BPcRqYPLjknhrnCKuPvsFvhpBbs5mJTKbL+wZhCFBqDYIfhFtmNne:d8kEdCBaxb Tw/X 768:aQ1PWoWzXyjJsTKJUniYs1pdLn4nDT622YuYDIhscWTJqLPNofEDy9nAXmIEHbKa:aQ 5WDziX+nD0LWT6FY"
+        },
+        {
+            "ioc_value": "sbackservice.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "compromise"
+            ],
+            "source_sentence": "YqvFN1itThAkmBFljWoJ7X0Lnj7Kf+YYi0D1r36YMtwRpxECLZ/q8tpq33:I6ao52pn Rr3FywRpxEKZ5q33 49152:6BPcRqYPLjknhrnCKuPvsFvhpBbs5mJTKbL+wZhCFBqDYIfhFtmNne:d8kEdCBaxb Tw/X 768:aQ1PWoWzXyjJsTKJUniYs1pdLn4nDT622YuYDIhscWTJqLPNofEDy9nAXmIEHbKa:aQ 5WDziX+nD0LWT6FY"
+        },
+        {
+            "ioc_value": "bimp-cdn.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "compromise"
+            ],
+            "source_sentence": "YqvFN1itThAkmBFljWoJ7X0Lnj7Kf+YYi0D1r36YMtwRpxECLZ/q8tpq33:I6ao52pn Rr3FywRpxEKZ5q33 49152:6BPcRqYPLjknhrnCKuPvsFvhpBbs5mJTKbL+wZhCFBqDYIfhFtmNne:d8kEdCBaxb Tw/X 768:aQ1PWoWzXyjJsTKJUniYs1pdLn4nDT622YuYDIhscWTJqLPNofEDy9nAXmIEHbKa:aQ 5WDziX+nD0LWT6FY"
+        },
+        {
+            "ioc_value": "realvar.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "compromise"
+            ],
+            "source_sentence": "YqvFN1itThAkmBFljWoJ7X0Lnj7Kf+YYi0D1r36YMtwRpxECLZ/q8tpq33:I6ao52pn Rr3FywRpxEKZ5q33 49152:6BPcRqYPLjknhrnCKuPvsFvhpBbs5mJTKbL+wZhCFBqDYIfhFtmNne:d8kEdCBaxb Tw/X 768:aQ1PWoWzXyjJsTKJUniYs1pdLn4nDT622YuYDIhscWTJqLPNofEDy9nAXmIEHbKa:aQ 5WDziX+nD0LWT6FY"
+        },
+        {
+            "ioc_value": "krnative.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "compromise"
+            ],
+            "source_sentence": "YqvFN1itThAkmBFljWoJ7X0Lnj7Kf+YYi0D1r36YMtwRpxECLZ/q8tpq33:I6ao52pn Rr3FywRpxEKZ5q33 49152:6BPcRqYPLjknhrnCKuPvsFvhpBbs5mJTKbL+wZhCFBqDYIfhFtmNne:d8kEdCBaxb Tw/X 768:aQ1PWoWzXyjJsTKJUniYs1pdLn4nDT622YuYDIhscWTJqLPNofEDy9nAXmIEHbKa:aQ 5WDziX+nD0LWT6FY"
+        },
+        {
+            "ioc_value": "norfolkinfosec.com",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [
+                "malware"
+            ],
+            "source_sentence": " Another lazarus injector - https://norfolkinfosec.com/another-lazarus-injector/  Lazarus FEIB heist - https://blog.trendmicro.com/trendlabs-security-intelligence/lazarus-continues-heists- mounts-attacks-on-financial-organizations-in-latin-america/"
+        },
+        {
+            "ioc_value": "blog.lexfo.fr",
+            "ioc_type": "IOC_DOMAIN",
+            "context_triggers": [],
+            "source_sentence": "The Lazarus Constellation - https://blog.lexfo.fr/ressources/Lexfo-WhitePaper-The_Lazarus_Constellation.pdf 25 www.adeo.com.tr About ADEODFIR"
+        }
+    ]
+}
